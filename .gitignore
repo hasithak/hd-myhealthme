@@ -1,0 +1,46 @@
+# ==========================================
+# Root .gitignore for hd-myhealthme monorepo
+# ==========================================
+
+# IDE & Editor files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+*.swp
+*.DS_Store
+
+# Build & Compiled Outputs (.NET)
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Dependencies & Build Outputs (Node / Vue)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Databases & Local Data
+*.db
+*.db-shm
+*.db-wal
+app.db
+
+# Environment Files & Secrets
+.env
+.env.local
+.env.*.local
+*.user.config
+
+# Logs & Temporary Files
+Logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
